@@ -163,5 +163,9 @@
       <li>Silver Medal, National Astronomy and Astrophysics Olympiad (2022)</li>
     </ul>
 
+    <p style="margin-top: 2em; font-weight: 600;">
+      <a href="experience">Next: Experience &rarr;</a>
+    </p>
+
   </main>
 </div>
