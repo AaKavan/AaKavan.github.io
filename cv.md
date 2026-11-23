@@ -30,3 +30,7 @@
   height="850px"
   style="border: none;">
 </iframe>
+
+<p style="margin-top: 2em; font-weight: 600;">
+  <a href="/">&larr; Back to Home</a>
+</p>

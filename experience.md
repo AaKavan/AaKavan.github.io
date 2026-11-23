@@ -68,3 +68,7 @@ For the full list of publications, talks, awards, and skills, see my <a href="cv
     <li>Developed the ability to interpret and create technical schematics and diagrams</li>
   </ul>
 </div>
+
+<p style="margin-top: 2em; font-weight: 600;">
+  <a href="publications">Next: Publications &amp; Conferences &rarr;</a>
+</p>

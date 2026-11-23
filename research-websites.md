@@ -34,3 +34,7 @@ A collection of websites I've built for specific research projects.
     I'm happy to share access. Stay tuned for the paper!
   </p>
 </div>
+
+<p style="margin-top: 2em; font-weight: 600;">
+  <a href="cv">Next: CV &rarr;</a>
+</p>
