@@ -147,7 +147,7 @@
 
     <ul>
       <li>Dorrit Hoffleit Research Scholarship, Yale University (2026)</li>
-      <li>Laura and Arch Brown Scholarship, W.A. Franke Honors College,University of Arizona<\li>
+      <li>Laura and Arch Brown Scholarship, W.A. Franke Honors College, University of Arizona</li>
       <li>Evelyn O. Bychinsky Promising Astronomer Award (2026)</li>
       <li>William F. Lucas Astronomy Scholarship, Steward Observatory (2026)</li>
       <li>College of Science Galileo Circle Scholar (Mathematics), University of Arizona (2026)</li>
