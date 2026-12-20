@@ -132,9 +132,8 @@
     <p>
       <strong>University of Arizona</strong>, Tucson, AZ<br>
       W.A. Franke Honors College<br>
-      Bachelor of Science in Physics, Mathematics (Comprehensive Emphasis), 
-      & Astronomy <em>(Expected Spring 2027)</em><br>
-      GPA: 4.0/4.0
+      B.S. in Physics, Astronomy, and Mathematics (Comprehensive Emphasis)<br>
+      Expected Spring 2027 &middot; <strong>GPA: 4.0/4.0</strong>
     </p>
 
     <p>
@@ -166,7 +165,7 @@
     </ul>
 
     <p style="margin-top: 2em; font-weight: 600;">
-      <a href="experience">Next: Experience &rarr;</a>
+      <a href="publications">Next: Publications &amp; Conferences &rarr;</a>
     </p>
 
   </main>

@@ -120,5 +120,5 @@ For the full list of publications, talks, awards, and skills, see my <a href="cv
 </div>
 
 <p style="margin-top: 2em; font-weight: 600;">
-  <a href="publications">Next: Publications &amp; Conferences &rarr;</a>
+  <a href="cv">Next: CV &rarr;</a>
 </p>

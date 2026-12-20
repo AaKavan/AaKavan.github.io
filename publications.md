@@ -66,5 +66,5 @@ Arizona Cosmology Lab, University of Arizona, Tucson, AZ, January 2026
    Phoenix, AZ, January 2026
 
 <p style="margin-top: 2em; font-weight: 600;">
-  <a href="research-websites">Next: Research Websites &rarr;</a>
+  <a href="experience">Next: Experience &rarr;</a>
 </p>
