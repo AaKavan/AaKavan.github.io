@@ -9,7 +9,7 @@
 # Curriculum Vitae
 
 <p class="cv-download">
-  <a href="cv/CV_Arshia_Akhtarkavan.pdf"
+  <a href="{{ '/cv/CV_Arshia_Akhtarkavan.pdf' | relative_url }}?v={{ site.time | date: '%s' }}"
      style="padding: 0.4em 0.8em;
             border: 1px solid #555;
             border-radius: 4px;
@@ -25,7 +25,7 @@
 
 <iframe
   class="cv-iframe"
-  src="cv/CV_Arshia_Akhtarkavan.pdf"
+  src="{{ '/cv/CV_Arshia_Akhtarkavan.pdf' | relative_url }}?v={{ site.time | date: '%s' }}"
   width="100%"
   height="850px"
   style="border: none;">

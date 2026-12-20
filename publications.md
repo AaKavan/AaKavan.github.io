@@ -10,22 +10,28 @@
 
 ## Publications
 
-1. ***Forward-Modeling Galaxy Kinematics and Morphology with Orthogonal JWST/NIRCam Grisms in the SAPPHIRES Early Data Release***  
-   **Akhtarkavan A.**, Liu Y., Egami E., Sun F., Zhu Y., *et al.* (manuscript in preparation).
+1. ***Galaxy Kinematics and Morphology from Joint Modelling of Orthogonal JWST/NIRCam Grism Observations of Paα in SAPPHIRES***  
+   **Akhtarkavan A.**, Liu Y., Egami E., Sun F., *et al.* (manuscript in preparation).
 
-2. ***Hallmark: Git-style version control for scientific data catalogues***  
-   **Akhtarkavan A.**, Chan C.-k., Muthukumarasamy R. A., Wu T., *et al.* (manuscript in preparation).
+2. ***Hallmark: Versioned catalogs for searching scientific data by filename parameters***  
+   Abdessalam N., **Akhtarkavan A.**, Chan C.-k., *et al.* (manuscript in preparation; [Code Repository](https://github.com/lanisrc/hallmark)).
 
-3. [***Surveying the Universe in 4D: Beating Cosmic Variance with Wide-Field Slitless Spectroscopy from HST, JWST, Euclid, Roman, and Beyond***](https://arxiv.org/abs/2609.23148)  
+3. [***RomanXYZ I. Galaxies and the Cosmic Web at Cosmic Noon from Roman Commissioning Grism Spectroscopy***](https://arxiv.org/abs/2612.27364)  
+   Zhu Y., Yue M., Ding J., …, **Akhtarkavan A.**, *et al.* (2026, submitted to *ApJ*; arXiv:2612.27364).
+
+4. [***RomanXYZ II: The discovery of a z ∼ 1 LRD from the Roman Space Telescope Commissioning Data***](https://arxiv.org/abs/2612.27363)  
+   Liu Y., Zhu Y., Lin X., …, **Akhtarkavan A.**, *et al.* (2026, to be submitted to *ApJL*; arXiv:2612.27363).
+
+5. [***Surveying the Universe in 4D: Beating Cosmic Variance with Wide-Field Slitless Spectroscopy from HST, JWST, Euclid, Roman, and Beyond***](https://arxiv.org/abs/2609.23148)  
    Petric A., Noirot G., Alberts S., …, **Akhtarkavan A.**, *et al.* (2026; arXiv:2609.23148).
 
-4. [***The First Photometric Evidence of a Transient/Variable Source at z > 5 with JWST***](https://doi.org/10.3847/1538-4357/ade78c)  
+6. [***The First Photometric Evidence of a Transient/Variable Source at z > 5 with JWST***](https://doi.org/10.3847/1538-4357/ade78c)  
    DeCoursey C., Egami E., Sun F., **Akhtarkavan A.**, *et al.* (2025, *ApJ*, 990, 31; [arXiv:2504.17007](https://arxiv.org/abs/2504.17007)).
 
-5. [***Slitless Areal Pure-Parallel HIgh-Redshift Emission Survey (SAPPHIRES): Early Data Release of Deep JWST/NIRCam Images and Spectra in MACS J0416 Parallel Field***](https://arxiv.org/abs/2503.15587)  
+7. [***Slitless Areal Pure-Parallel HIgh-Redshift Emission Survey (SAPPHIRES): Early Data Release of Deep JWST/NIRCam Images and Spectra in MACS J0416 Parallel Field***](https://arxiv.org/abs/2503.15587)  
    Sun F., Fudamoto Y., Lin X., Helton J. M., Hsiao T. Y-Y., Egami E., **Akhtarkavan A.**, *et al.* (*ApJS*, accepted; arXiv:2503.15587).
 
-6. [***Discovery of 39 Transients/Variables (z<sub>host</sub> = 0.437–5.271) in GOODS-N using JADES and CONGRESS JWST/NIRCam Images***](https://www.wis-tns.org/astronotes/astronote/2024-264)  
+8. [***Discovery of 39 Transients/Variables (z<sub>host</sub> = 0.437–5.271) in GOODS-N using JADES and CONGRESS JWST/NIRCam Images***](https://www.wis-tns.org/astronotes/astronote/2024-264)  
    DeCoursey C., Egami E., Sun F., **Akhtarkavan A.**, *et al.* (2024; Transient Name Server AstroNote 264).
 
 ## Conferences & Presentations
@@ -56,7 +62,7 @@
 Arizona Cosmology Lab, University of Arizona, Tucson, AZ, January 2026
 
 7. **"Forward-Modeling Emission Line Galaxy Kinematics and Morphology with JWST NIRCam Grisms"**  
-   iPoster Presentation, *247th Meeting of the American Astronomical Society (AAS 247)*  
+   [iPoster Presentation](https://aas247-aas.ipostersessions.com/Default.aspx?s=2D-A7-0A-E6-2B-FA-43-37-43-3F-9C-59-17-0C-30-D4) ([AAS Abstract](https://scixplorer.org/abs/2026AAS...24728204A/abstract)), *247th Meeting of the American Astronomical Society (AAS 247)*  
    Phoenix, AZ, January 2026
 
 <p style="margin-top: 2em; font-weight: 600;">
